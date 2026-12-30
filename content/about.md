@@ -34,6 +34,6 @@ Rollin Brummette believes in taking risks. The Americana singer-songwriter and g
 
 His musical style is reminiscent of Tyler Childers and John Denver, but with deeper vocals mixed with country and folk-rock instrumentation. His perceptive lyrics explore change, growth, and relationships against a backdrop of timeless instrumentation.
 
-Inspired by his musician father, John Denver, and classic rock bands like Rush and Boston, Rollin brings an authentic voice to the Americana genre — one rooted in Michigan farmland and refined in Nashville.
+Inspired by his Dad playing guitar, John Denver, and classic rock bands like Rush and Boston, Rollin brings an authentic voice to the Americana genre — one rooted in Michigan farmland and refined in Nashville.
 
-Now back in Michigan, Rollin has taken more of a step back at playing the solo acoustic gigs, to focus on his new band [Runnin Redlights](https://www.rollinbrummette.com/band).
+Now back in Michigan, Rollin has his sights focused on his new band [Runnin Redlights](https://www.rollinbrummette.com/band) and the occasional acoustic show around Michigan.
