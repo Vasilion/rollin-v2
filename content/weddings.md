@@ -1,7 +1,7 @@
 ---
-title: A Wedding Singer & Guitarist For Your Special Day
-subtitle: "Looking for an acoustic wedding musician near you? Let Rollin
-  Brummette be your musician on your wedding day. "
+title: A Wedding Musician For Your Special Day
+subtitle: "Looking for an acoustic wedding guitarist and singer near you? Let
+  Rollin Brummette be your musician on your wedding day. "
 heroImage: /media/img_0165.jpg
 featuredImage: ""
 introText: Make your special day unforgettable with live Americana and country
@@ -22,10 +22,7 @@ packages:
       to dancing. Includes full band option. 3-4 hours.
     price: Contact for pricing
 gallery: []
-testimonials:
-  - quote: "We were delighted to have Rollin play at our Wedding. His voice is so
-      soothing and it made for the perfect day. "
-    name: Jugglin Jigsaw
+testimonials: []
 ---
 It doesn't matter if its a small, intimant ceremony or a large reception, Rollin brings a personal touch to every performance. With a repertoire spanning classic country, Americana, folk, and modern favorites, every setlist is tailored to your vision.
 
