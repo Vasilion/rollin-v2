@@ -1,7 +1,8 @@
 ---
-title: A Wedding Musician For Your Special Day
-subtitle: "Looking for an acoustic wedding guitarist and singer near you? Let
-  Rollin Brummette be your musician on your wedding day. "
+title: An Americana Musician For Your Wedding
+subtitle: Looking for an Americana wedding musician near you? Book Rollin
+  Brummette for live music that brings warmth and personality to your special
+  day.
 heroImage: /media/img_0165.jpg
 featuredImage: ""
 introText: Make your special day unforgettable with live Americana and country
